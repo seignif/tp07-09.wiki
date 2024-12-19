@@ -1,3 +1,15 @@
 #Tp07 Fraction
 
-La classe Fraction implémente les opérations de base sur les fractions (addition, soustraction, multiplication, division, etc.) en garantissant la simplification des fractions. L'implémentation de la classe Fraction peut être trouvée [ici](07a9fc753554b6880baec435060ab406eda8f8c8)
+## objectif:
+La classe Fraction implémente les opérations de base sur les fractions (addition, soustraction, multiplication, division, etc.) en garantissant la simplification des fractions. L'implémentation de la classe Fraction peut être trouvée [ici]()
+## Méthodes et opérateurs:
+Les méthodes surchargées permettent de gérer les opérations entre fractions de manière intuitive, comme l'addition (__add__), la soustraction (__sub__), la multiplication (__mul__), la division (__truediv__), et l'égalité (__eq__).
+## Propriétés et validation :
+La classe vérifie que le numérateur et le dénominateur sont des entiers et que le dénominateur n'est pas nul, ce qui garantit la validité des fractions. De plus, la fraction est automatiquement réduite à sa forme la plus simple lors de sa création.
+
+# main
+montrer l'utilisation de la classe fraction [ici](main.py)
+
+# vidéo démonstration
+vous trouvez la video présentation [ici](video)
+
