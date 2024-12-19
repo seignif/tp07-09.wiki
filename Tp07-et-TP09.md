@@ -44,3 +44,7 @@ voici une retranscription des paramètres employés dans les tests ainsi que les
 |is_unit|fraction(1,3)|true|
 |is_adjacent_to|fraction(1,2) adjacente à fraction(1,3)|true|
 
+## vidéo
+
+la vidéo se trouve [ici](video)
+
