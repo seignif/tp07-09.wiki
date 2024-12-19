@@ -15,4 +15,20 @@ vous trouvez la video présentation [ici](video)
 
 # Tp09 - Validation
 Lors de l'exécution du [script de validation](https://github.com/seignif/tp07-09/blob/main/tp09.py) , voici le résultat imprimé dans le terminal :
+Ran 9 tests in 0.006s
+
+OK
+
+voici une retranscription des paramètres employés dans les tests ainsi que les valeurs retournées par le script.
+<html>
+<body>
+<!--StartFragment-->
+Méthode | Test # | Entrée | Résultat attendu | Commentaire
+-- | -- | -- | -- | --
+
+
+</tbody><!--EndFragment-->
+</body>
+</html>
+
 
