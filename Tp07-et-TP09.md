@@ -11,7 +11,7 @@ La classe vérifie que le numérateur et le dénominateur sont des entiers et qu
 montrer l'utilisation de la classe fraction [ici](https://github.com/seignif/tp07-09/blob/main/main.py)
 
 ## vidéo démonstration
-vous trouvez la video présentation [ici](video)
+vous trouvez la video présentation [ici](https://github.com/seignif/tp07-09/blob/main/videoTp07.mkv)
 
 # Tp09 - Validation
 Lors de l'exécution du [script de validation](https://github.com/seignif/tp07-09/blob/main/tp09.py) , voici le résultat imprimé dans le terminal :
