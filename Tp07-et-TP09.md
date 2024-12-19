@@ -25,10 +25,22 @@ voici une retranscription des paramètres employés dans les tests ainsi que les
 | ------------- | ------------- | ----------- |
 | __init__ | fraction(1,2)  |1/2|
 |   |fraction(-3,6)   |-1/2|
-|   | fraction(4,-8)  |1/2|
+|   |fraction(4,-8)   |1/2|
 |   |fraction(0,5)    |-1/2|
-|   |fraction(0,5)    |-1/2|
-|   |fraction(0,5)    |-1/2|
-|   |fraction(0,5)    |-1/2|
-|   |fraction(0,5)    |-1/2|
-|   |fraction(0,5)    |-1/2|
+|   |fraction(1,0)    |-1/2|
+|__add__|fraction(1,2) + fraction(1,3)    |5/6|
+|   |fraction(1,2) + fraction(-1,2)   |0|
+|__sub__|fraction(1,2) - fraction(1,3)    |1/6|
+|   |fraction(1,2) + fraction(-1,2)   |0|
+|__mul__|fraction(1,2) * fraction(2,3)   |1/3|
+|__truediv__   |fraction(1,2)/fraction(2,3)|3/4|
+|   |fraction(1,2)/fraction(0,1)   |exception|
+|__pow__|fraction(2,3)**2|4/9|
+|       |fraction(2,3)**-1|3/2|
+|__float__|fraction(1,2<&|0.5|
+|is_zero|fraction(0,1)|true|
+|is_integer|fraction(4,2)|true|
+|is_proper|fraction(1,2)|true|
+|is_unit|fraction(1,3)|true|
+|is_adjacent_to|fraction(1,2) adjacente à fraction(1,3)|true|
+
