@@ -8,11 +8,11 @@ Les méthodes surchargées permettent de gérer les opérations entre fractions 
 La classe vérifie que le numérateur et le dénominateur sont des entiers et que le dénominateur n'est pas nul, ce qui garantit la validité des fractions. De plus, la fraction est automatiquement réduite à sa forme la plus simple lors de sa création.
 
 ## main
-montrer l'utilisation de la classe fraction [ici](main.py)
+montrer l'utilisation de la classe fraction [ici](https://github.com/seignif/tp07-09/blob/main/main.py)
 
 ## vidéo démonstration
 vous trouvez la video présentation [ici](video)
 
 # Tp09 - Validation
-Lors de l'exécution du [script de validation]() , voici le résultat imprimé dans le terminal :
+Lors de l'exécution du [script de validation](https://github.com/seignif/tp07-09/blob/main/tp09.py) , voici le résultat imprimé dans le terminal :
 
