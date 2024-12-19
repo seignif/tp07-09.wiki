@@ -20,15 +20,15 @@ Ran 9 tests in 0.006s
 OK
 
 voici une retranscription des paramètres employés dans les tests ainsi que les valeurs retournées par le script.
-<html>
-<body>
-<!--StartFragment-->
-Méthode | Test # | Entrée | Résultat attendu | Commentaire
--- | -- | -- | -- | --
 
-
-</tbody><!--EndFragment-->
-</body>
-</html>
-
-
+| Méthode | Paramètres | Valeur de retour |
+| ------------- | ------------- | ----------- |
+| __init__ | fraction(1,2)  |1/2|
+|   |fraction(-3,6)   |-1/2|
+|   | fraction(4,-8)  |1/2|
+|   |fraction(0,5)    |-1/2|
+|   |fraction(0,5)    |-1/2|
+|   |fraction(0,5)    |-1/2|
+|   |fraction(0,5)    |-1/2|
+|   |fraction(0,5)    |-1/2|
+|   |fraction(0,5)    |-1/2|
