@@ -37,7 +37,7 @@ voici une retranscription des paramètres employés dans les tests ainsi que les
 |   |Fraction(1,2)/Fraction(0,1)   |exception|
 |__pow__|Fraction(2,3)**2|4/9|
 |       |Fraction(2,3)**-1|3/2|
-|__float__|Fraction(1,2<&|0.5|
+|__float__|Fraction(1,2)|0.5|
 |is_zero|fraction(0,1)|true|
 |is_integer|fraction(4,2)|true|
 |is_proper|Fraction(1,2)|true|
