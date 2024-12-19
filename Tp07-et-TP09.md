@@ -1,7 +1,7 @@
 # Tp07 Fraction
 
 ### objectif:
-La classe Fraction implémente les opérations de base sur les fractions (addition, soustraction, multiplication, division, etc.) en garantissant la simplification des fractions. L'implémentation de la classe Fraction peut être trouvée [ici]()
+La classe Fraction implémente les opérations de base sur les fractions (addition, soustraction, multiplication, division, etc.) en garantissant la simplification des fractions. L'implémentation de la classe Fraction peut être trouvée [ici](https://github.com/seignif/tp07-09/blob/main/tp07.py)
 ### Méthodes et opérateurs:
 Les méthodes surchargées permettent de gérer les opérations entre fractions de manière intuitive, comme l'addition (__add__), la soustraction (__sub__), la multiplication (__mul__), la division (__truediv__), et l'égalité (__eq__).
 ### Propriétés et validation :
