@@ -50,5 +50,5 @@ voici une retranscription des paramètres employés dans les tests ainsi que les
 
 ## vidéo
 
-la vidéo se trouve [ici](video)
+la vidéo se trouve [ici](https://github.com/seignif/tp07-09/blob/main/videoTp09.mkv)
 
