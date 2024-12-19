@@ -15,9 +15,12 @@ vous trouvez la video présentation [ici](https://github.com/seignif/tp07-09/blo
 
 # Tp09 - Validation
 Lors de l'exécution du [script de validation](https://github.com/seignif/tp07-09/blob/main/tp09.py) , voici le résultat imprimé dans le terminal :
-Ran 9 tests in 0.006s
+Ran 14 tests in 0.013s
 
 OK
+# code coverage
+![image](https://github.com/user-attachments/assets/af8dc28b-8930-4146-95cc-ce8d8d0ef1d3)
+
 
 voici une retranscription des paramètres employés dans les tests ainsi que les valeurs retournées par le script.
 
